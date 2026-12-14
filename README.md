@@ -5,7 +5,7 @@
 **Agent skill for sellers and founders tired of copying yesterday's bestseller: adjacent-market star signals, STP, beachhead selection, five-layer product design, traffic-light filtering, anti-clone defence, low-capital tests.**
 
 ```bash
-npx skills add enzymeXcleaner/from-star-to-hero-product
+npx skills add startoheroproducts/from-star-to-hero-product
 ```
 
 ## What it does
